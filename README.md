@@ -25,6 +25,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | [MoonPack](https://github.com/Ripplini/moonpack) | 把角色立绘变成桌面宠物角色包的小工具 |
+| [MoonFocus](https://github.com/Ripplini/moonfocus) | 角色陪伴番茄钟，[下载 exe 双击运行](https://github.com/Ripplini/moonfocus/releases/download/v0.1.0/MoonFocus.exe) |
+| [MemoryPort](https://github.com/Ripplini/memoryport) | AI 记忆搬家工具，[下载 exe 双击运行](https://github.com/Ripplini/memoryport/releases/download/v0.1.0/MemoryPort.exe) |
 | MoonPet | 筹备中：可导入自己 OC 立绘的桌面角色 |
 
 ### 🌊 一点私人的
